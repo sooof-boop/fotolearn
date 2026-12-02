@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; }
+  body {
+    background-color: #F4F5F8;
+    color: #12111A;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    max-width: 430px;
+    margin: 0 auto;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .film-holes {
+    background-image: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 36px,
+      #1a1a2e 36px,
+      #1a1a2e 38px
+    );
+  }
+}
